@@ -148,9 +148,9 @@ agents, an npm package, and a growing arcade of browser games.
 </div>
 
 
-<div align="center">
+<!-- <div align="center">
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ntd4996&bg_color=0D1117&color=00D9FF&line=FF6B9D&point=ffffff&area_color=00D9FF&area=true&hide_border=true"/>
-</div>
+</div> -->
 
 <br/>
 
